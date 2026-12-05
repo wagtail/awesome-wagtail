@@ -136,6 +136,7 @@ _You might also like [Awesome Django](https://github.com/wsvincent/awesome-djang
 
 ### Content Management
 
+- [Wagtail AI Detector](https://github.com/assetfeed/ai-detector-plugins/tree/main/wagtail) - Check the text of a page for passages that read as AI-written from the Wagtail admin, with the AssetFeed AI content detector. English only; a probabilistic estimate.
 - [Wagtail Sharing](https://github.com/cfpb/wagtail-sharing) - Easier sharing of Wagtail drafts.
 - [Wagtail Transfer](https://github.com/wagtail/wagtail-transfer) - Content transfer for Wagtail.
 - [Wagtail Content Import](https://github.com/torchbox/wagtail-content-import) - A module for importing page content into Wagtail from third-party sources. Docs: ...
