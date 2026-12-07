@@ -95,6 +95,7 @@ _You might also like [Awesome Django](https://github.com/wsvincent/awesome-djang
 - [wagtail-meta-preview](https://github.com/Frojd/wagtail-meta-preview) - Wagtail Meta Preview provides panels for previewing Facebook sharing, Twitter sharing and Google search results in the Wagtail admin.
 - [Wagtail Yoast](https://github.com/Aleksi44/wagtailyoast) - Wagtail + Yoast.
 - [Wagtail SEO](https://github.com/coderedcorp/wagtail-seo) - Search engine and social media optimization for Wagtail.
+- [Wagtail SEO Tools](https://github.com/zielniok/wagtail-seo-tools) - Per-page noindex and nofollow, robots.txt and llms.txt settings, breadcrumb structured data and link attributes.
 
 ### Customer experience
 
