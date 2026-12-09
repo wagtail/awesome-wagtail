@@ -10,7 +10,7 @@ Please ensure your pull request adheres to the following guidelines.
 
 - Additions should be awesome. Tell us why you think your addition should be included.
 - Should be related to Wagtail.
-- For packages - they should be tested and documented.
+- For packages - they should be tested and documented. They need to be at least 4 weeks old, released on PyPI, and have signs of adoption like stars or downloads.
 
 ### Pull request process
 
