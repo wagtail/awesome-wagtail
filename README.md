@@ -154,6 +154,8 @@ _You might also like [Awesome Django](https://github.com/wsvincent/awesome-djang
 - [Wagtail Grapple](https://github.com/torchbox/wagtail-grapple) - A Wagtail app that makes building GraphQL endpoints a breeze.
 - [wagtail-subscriptions](https://github.com/mojnomiya/wagtail_subscriptions) - A comprehensive subscription management system for Wagtail CMS that provides everything you need to build a SaaS application with subscription billing.
 
+- [wagtail-ai](https://github.com/wagtail/wagtail-ai) - AI features for Wagtail CMS, including title and description generation and image alt text.
+
 ## Tools
 
 ### Templates & Starter Kits
